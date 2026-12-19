@@ -93,10 +93,63 @@
 #whiteout.visible{opacity:1;visibility:visible}
 @media(max-width:600px){.room-world{width:150vw;height:75vh;min-height:400px}.band{left:10%;right:10%;bottom:14%;height:48%}.window{border-width:6px}.room{border-width:6px}.amp{height:15%}.poster{border-width:3px}.caption{font-size:8px}.house{height:52vh}.house-window{left:12%;width:76%}#dialogue{padding:16px 17px 13px;bottom:max(12px,env(safe-area-inset-bottom))}.line{min-height:4.2em}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* === PIXEL-ART GAME SKIN === */
+:root{color-scheme:dark;--white:#f4efff;--muted:#a6a0c9;--purple:#9857ff;--ink:#080b25;--electric:#39bfff}
+html,body,#game{background:#070b24;color:var(--white);font-family:"Courier New",monospace;letter-spacing:.02em}
+button{font-family:"Courier New",monospace;font-weight:900}
+.scene{transition:opacity .55s steps(5),visibility .55s steps(1)}
+.date-card{background:repeating-linear-gradient(0deg,#090d2b 0 7px,#0b1033 7px 14px);image-rendering:pixelated}
+.date-card:before{content:"";position:absolute;inset:18px;border:4px solid #5738bd;box-shadow:6px 6px 0 #17104c,inset 0 0 0 4px #17164b;pointer-events:none}
+.date-card .date{font-family:"Courier New",monospace;font-weight:1000;letter-spacing:.08em;text-shadow:4px 4px 0 #5630bc,7px 7px 0 #080b24}
+.date-card .sub{color:#b6c8ff;font-weight:900;text-shadow:2px 2px #141044}
+.date-line{height:5px;background:repeating-linear-gradient(90deg,#39bfff 0 8px,#9857ff 8px 16px,transparent 16px 21px);box-shadow:0 4px 0 #16134a}
+.room{border:12px solid #17164c;box-shadow:10px 10px 0 #020516,0 0 0 5px #4c35b3;background:repeating-linear-gradient(0deg,#292451 0 8px,#30295b 8px 16px)}
+.back-wall{background:repeating-linear-gradient(90deg,#34305f 0 14px,#302958 14px 28px);border-bottom:8px solid #11143b}
+.window{border:10px solid #17164c;background:repeating-linear-gradient(0deg,#182d64 0 10px,#1c3b79 10px 20px)}
+.poster{border:6px solid #17164c;background:#5329a7;box-shadow:5px 5px 0 #100d39;transform:none}
+.shelf,.floor{border-color:#14123f}
+.amp{border:5px solid #17164c;border-radius:0;box-shadow:6px 6px 0 #090b2b;background:#242047}
+.amp:before{border:3px solid #5951a2;background:repeating-linear-gradient(0deg,#17172e 0 5px,#3c3770 5px 10px)}
+.person{filter:drop-shadow(4px 4px 0 #090b24)}
+.body,.head,.hair,.leg,.instrument{border-radius:0}
+.head{box-shadow:inset 0 -5px 0 #0003}
+.instrument{border:4px solid #17164c;box-shadow:4px 4px 0 #090b24}
+.instrument:before{height:9px;background:#d8d1ff}
+.caption{color:#d2c8ff;font-weight:900;text-shadow:2px 2px #0b0d2b}
+#city{background:repeating-linear-gradient(0deg,#080d2c 0 8px,#0c1239 8px 16px)}
+.skyline{background:linear-gradient(180deg,#0b1540,#17134b 65%,#080b24)}
+.moon{border-radius:0;box-shadow:8px 8px 0 #7776c2,0 0 0 5px #4a3da0}
+.building{border:3px solid #28265e;background:repeating-linear-gradient(0deg,#121a3b 0 9px,#1b2451 9px 18px);box-shadow:5px 5px 0 #080b24}
+.building:after{background:repeating-linear-gradient(0deg,transparent 0 15px,#b9a7ff 16px 22px,transparent 23px 34px)}
+.road{border-top:5px solid #4b3b9b}
+.car{border-radius:0;box-shadow:5px 5px 0 #080b24,0 0 18px #e86a6a66}
+.car:before{border-radius:0}
+.house{border:10px solid #211b65;box-shadow:9px 9px 0 #06091f,0 0 0 5px #6240c9;background:repeating-linear-gradient(90deg,#28234f 0 12px,#32295c 12px 24px)}
+.house-window{border:10px solid #17164c}
+.couch{border-radius:0;box-shadow:inset 0 10px #79566d}
+.seated .body,.seated .head,.seated .hair{border-radius:0}
+#dialogue{border:4px solid #7952e8;border-radius:0;background:repeating-linear-gradient(0deg,#10163c 0 8px,#151b49 8px 16px);box-shadow:7px 7px 0 #05071c;padding:18px 22px}
+.speaker{color:#59caff;font-weight:1000}
+.line{font-family:"Courier New",monospace;font-weight:700}
+.next,#skip{border:3px solid #8e63ff;border-radius:0;background:#29205f;color:#fff;box-shadow:4px 4px 0 #080a24}
+.next:hover,#skip:hover{background:#5630a8}
+#blackout{background:#03051b}
+#whiteout{background:#f4f0ff}
+#hud{position:absolute;z-index:9;top:max(12px,env(safe-area-inset-top));left:14px;right:14px;display:flex;align-items:center;justify-content:space-between;gap:8px;pointer-events:none}
+.hud-brand{display:flex;align-items:center;gap:8px;color:#fff;font-weight:1000;font-size:clamp(11px,2.1vw,18px);text-shadow:3px 3px #602fc1;line-height:1.05}
+.hud-guitar{font-size:clamp(23px,4vw,36px);filter:drop-shadow(3px 3px 0 #5927b7)}
+.hud-stats{display:flex;gap:7px}
+.hud-stat{padding:8px 10px;border:3px solid #6845d4;background:#11163c;box-shadow:4px 4px 0 #06091f;font-size:clamp(10px,1.8vw,15px);font-weight:1000;white-space:nowrap;color:#f5f0ff}
+.hud-stat b{color:#53caff}
+@media(max-width:600px){#hud{left:9px;right:9px;top:max(8px,env(safe-area-inset-top))}.hud-brand{font-size:10px}.hud-guitar{font-size:23px}.hud-stat{padding:6px 7px;font-size:10px}.date-card:before{inset:9px;border-width:3px}#dialogue{border-width:3px}}
+
 </style>
 </head>
 <body>
 <main id="game" aria-label="Awake Up! Tycoon — вступительная сцена">
+<div id="hud"><div class="hud-brand"><span class="hud-guitar">🎸</span><span>AWAKE UP!<br>TYCOON</span></div><div class="hud-stats"><div class="hud-stat">🪙 <b>0</b></div><div class="hud-stat">♟ <b>0</b> фанатов</div></div></div>
+
 <section class="scene date-card active" id="date1"><div class="date">22 ИЮНЯ 2025 ГОДА</div><div class="sub">Лето. Начало новой истории.</div><div class="date-line"></div></section>
 <section class="scene" id="opening">
  <div class="room-world"><div class="room"><div class="back-wall"></div><div class="window"><div class="window-glow"></div></div><div class="poster">AWAKE<br>UP!</div><div class="shelf"></div><div class="amp a1"></div><div class="amp a2"></div><div class="floor"></div>
