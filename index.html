@@ -30,8 +30,7 @@ tbody td{height:58px;padding:7px 10px}tbody tr:last-child td{border-bottom:0}tr 
 <main class="page"><header class="top"><div><div class="eyebrow">Личный дневник</div><h1>Моя успеваемость</h1><p class="subtitle">Оценки за 10 и 11 класс в одном месте</p></div><div class="legend"><span class="dot"></span> Нажми на ячейку, чтобы выбрать оценку</div></header>
 <nav class="tabs" aria-label="Разделы"><button class="tab active" data-view="10">10 класс</button><button class="tab" data-view="11">11 класс</button><button class="tab" data-view="attestat">Аттестат</button></nav><section class="panel" id="gradePanel" aria-label="Таблица успеваемости"><div class="table-scroll"><table>
 <colgroup><col class="subject"><col><col><col><col><col><col></colgroup><thead>
-<tr><th rowspan="2">Предмет</th><th colspan="3" class="group10">10 класс</th><th colspan="3" class="group11">11 класс</th></tr>
-<tr><th>1 полугодие</th><th>2 полугодие</th><th>Год</th><th>1 полугодие</th><th>2 полугодие</th><th>Год</th></tr>
+<tr id="gradeGroupRow"><th rowspan="2">Предмет</th></tr><tr id="gradePeriodRow"></tr>
 </thead><tbody id="subjects"></tbody></table></div>
 <div class="footer"><span><strong id="filledCount">0</strong> оценок заполнено</span><span>Изменения сохраняются автоматически на этом устройстве</span></div></section><section class="summary" id="attestatPanel" hidden><div class="summary-heading"><div><div class="eyebrow">Документ об образовании</div><h2>Аттестат</h2></div><p>Итог по каждому предмету на основе оценок за 10 и 11 класс</p></div><div class="summary-grid" id="finalGrades"></div></section></main>
 <div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="pickerTitle"><div class="picker">
